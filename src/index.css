@@ -1,0 +1,236 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,600,700,800,900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Critical CSS for above-the-fold content - loaded first for SEO */
+.critical-above-fold {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  line-height: 1.6;
+}
+
+/* Performance optimized animations - reduce motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Enhanced focus styles for accessibility and SEO */
+*:focus-visible {
+  outline: 2px solid hsl(var(--primary));
+  outline-offset: 2px;
+}
+
+@layer base {
+  :root {
+    /* TalentCure Healthcare Blue Palette */
+    --background: 210 20% 98%; /* #F9FAFB off-white */
+    --foreground: 220 26% 14%; /* Dark blue-gray text */
+    --card: 0 0% 100%; /* Pure white cards */
+    --card-foreground: 220 26% 14%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 26% 14%;
+    --primary: 221 83% 27%; /* #1E3A8A Primary Blue */
+    --primary-foreground: 210 40% 98%;
+    --secondary: 214 95% 93%; /* Light blue background */
+    --secondary-foreground: 221 83% 27%;
+    --muted: 220 14% 89%; /* #E5E7EB light gray-blue */
+    --muted-foreground: 220 9% 46%;
+    --accent: 213 94% 68%; /* #2563EB Accent Blue */
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 220 14% 89%;
+    --input: 220 14% 89%;
+    --ring: 213 94% 68%;
+    
+    /* Healthcare specific colors */
+    --healthcare-primary: 221 83% 27%; /* #1E3A8A Primary Blue */
+    --healthcare-accent: 213 94% 68%; /* #2563EB Accent Blue */
+    --healthcare-secondary: 188 91% 37%; /* #0891B2 Blue-Green */
+    --healthcare-support: 237 87% 67%; /* #6366F1 Blue-Purple */
+    
+    /* Chart colors for dashboards */
+    --chart-1: 213 94% 68%; /* Accent Blue */
+    --chart-2: 237 87% 67%; /* Support Blue-Purple */
+    --chart-3: 188 91% 37%; /* Secondary Blue-Green */
+    --chart-4: 221 83% 27%; /* Primary Blue */
+    --chart-5: 220 9% 46%; /* Muted foreground */
+    
+    --radius: 0.75rem; /* Slightly rounded for modern feel */
+  }
+
+  .dark {
+    --background: 221 39% 11%; /* Dark blue background */
+    --foreground: 210 40% 98%;
+    --card: 221 39% 11%;
+    --card-foreground: 210 40% 98%;
+    --popover: 221 39% 11%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 213 94% 68%; /* Accent Blue for dark mode */
+    --primary-foreground: 221 39% 11%;
+    --secondary: 221 39% 18%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 221 39% 18%;
+    --muted-foreground: 220 14% 71%;
+    --accent: 213 94% 68%;
+    --accent-foreground: 221 39% 11%;
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 221 39% 18%;
+    --input: 221 39% 18%;
+    --ring: 213 94% 68%;
+    
+    /* Dark mode healthcare colors */
+    --healthcare-primary: 213 94% 68%;
+    --healthcare-accent: 237 87% 67%;
+    --healthcare-secondary: 188 91% 47%;
+    --healthcare-support: 237 87% 67%;
+    
+    --chart-1: 213 94% 68%;
+    --chart-2: 237 87% 67%;
+    --chart-3: 188 91% 47%;
+    --chart-4: 221 83% 47%;
+    --chart-5: 220 14% 71%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-work-sans leading-relaxed;
+    zoom: 95%;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-satoshi font-bold leading-tight;
+  }
+  
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl;
+  }
+  
+  h2 {
+    @apply text-3xl md:text-4xl lg:text-5xl;
+  }
+  
+  h3 {
+    @apply text-2xl md:text-3xl;
+  }
+  
+  .text-body {
+    @apply text-base md:text-lg leading-relaxed font-work-sans;
+  }
+  
+  .text-subhead {
+    @apply text-xl md:text-2xl font-medium font-work-sans;
+  }
+}
+
+/* Enhanced healthcare gradients and design tokens */
+.bg-gradient-healthcare {
+  background: linear-gradient(135deg, hsl(var(--healthcare-primary)) 0%, hsl(var(--healthcare-accent)) 100%);
+}
+
+.bg-gradient-healthcare-soft {
+  background: linear-gradient(135deg, hsl(var(--background)) 0%, hsl(var(--secondary)) 100%);
+}
+
+.bg-gradient-isometric {
+  background: linear-gradient(145deg, hsl(var(--healthcare-accent)) 0%, hsl(var(--healthcare-support)) 50%, hsl(var(--healthcare-secondary)) 100%);
+}
+
+.section-padding {
+  @apply py-16 md:py-24 lg:py-32;
+}
+
+.container-spacing {
+  @apply px-6 md:px-8 lg:px-12;
+}
+
+/* Healthcare-focused button styles with isometric feel */
+.btn-primary {
+  @apply bg-healthcare-accent text-white hover:bg-healthcare-primary rounded-xl px-8 py-4 font-semibold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 hover:scale-105;
+}
+
+.btn-secondary {
+  @apply bg-healthcare-secondary text-white hover:bg-healthcare-primary rounded-xl px-8 py-4 font-semibold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 hover:scale-105;
+}
+
+.btn-outline {
+  @apply border-2 border-healthcare-accent text-healthcare-accent hover:bg-healthcare-accent hover:text-white rounded-xl px-8 py-4 font-semibold transition-all duration-300 transform hover:-translate-y-1;
+}
+
+/* Isometric card styles */
+.card-enhanced {
+  @apply bg-card rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 p-8 border border-muted transform hover:-translate-y-2 hover:rotate-1;
+}
+
+.card-isometric {
+  @apply bg-gradient-to-br from-card to-secondary/20 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-500 p-8 border-l-4 border-healthcare-accent transform hover:-translate-y-3 hover:scale-[1.02];
+}
+
+/* Healthcare professional tag styles */
+.tag-healthcare {
+  @apply bg-healthcare-secondary/10 text-healthcare-secondary px-3 py-1 rounded-full text-sm font-medium border border-healthcare-secondary/20;
+}
+
+.tag-active {
+  @apply bg-healthcare-secondary text-white px-3 py-1 rounded-full text-sm font-semibold;
+}
+
+/* Form elements with healthcare styling */
+.input-enhanced {
+  @apply border-2 border-muted focus:border-healthcare-accent focus:ring-2 focus:ring-healthcare-accent/20 rounded-xl px-4 py-3 transition-all duration-300 bg-card;
+}
+
+/* Healthcare dashboard styles */
+.dashboard-stat {
+  @apply bg-gradient-to-br from-healthcare-accent to-healthcare-support text-white rounded-2xl p-6 shadow-lg transform hover:-translate-y-1 transition-all duration-300;
+}
+
+.dashboard-chart {
+  @apply bg-card rounded-2xl shadow-lg border border-muted p-6 hover:shadow-xl transition-shadow duration-300;
+}
+
+/* Animation classes */
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: hsl(var(--muted));
+  border-radius: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground) / 0.3);
+  border-radius: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.5);
+}

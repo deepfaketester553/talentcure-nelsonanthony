@@ -1,0 +1,37 @@
+
+{
+  "name": "TalentCure - AI Healthcare Recruitment Platform",
+  "short_name": "TalentCure",
+  "description": "AI-powered healthcare recruitment platform for hiring nurses, physicians, and allied health professionals in the U.S.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "categories": ["business", "productivity", "medical"],
+  "lang": "en-US",
+  "dir": "ltr",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/lovable-uploads/22a77d17-2f7a-4872-a3ba-69eb5df8d08e.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/lovable-uploads/22a77d17-2f7a-4872-a3ba-69eb5df8d08e.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/lovable-uploads/22a77d17-2f7a-4872-a3ba-69eb5df8d08e.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "platform": "wide"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+
+User-agent: *
+Allow: /
+
+# SEO optimized pages
+Allow: /healthcare-recruitment-platform
+Allow: /for-employers
+Allow: /recruit-healthcare-professionals-usa
+Allow: /allied-health-recruitment-usa
+Allow: /locum-and-travel-healthcare-recruitment
+Allow: /hire-nurses
+Allow: /hire-doctors
+Allow: /blog
+Allow: /about
+Allow: /pricing
+Allow: /contact
+Allow: /book-demo
+
+# Comparison pages
+Allow: /compare-healthcare-recruitment-platforms
+Allow: /ai-vs-traditional-recruiting
+Allow: /how-to-hire-healthcare-professionals-usa
+Allow: /healthcare-staffing-trends-2024
+
+# Public pages
+Allow: /privacy
+Allow: /terms
+
+# Dashboard pages (require authentication)
+Disallow: /dashboard/*
+Disallow: /candidates
+Disallow: /jobs
+Disallow: /interviews
+Disallow: /pipeline
+Disallow: /settings
+Disallow: /integrations
+Disallow: /departments
+Disallow: /candidate-ranking
+
+# Block common spam paths
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /wp-content/
+Disallow: /admin/
+Disallow: /administrator/
+Disallow: /cgi-bin/
+
+# Block query parameters
+Disallow: /*?
+Disallow: /*&
+
+# Crawl delay for polite crawling
+Crawl-delay: 1
+
+# Sitemap
+Sitemap: https://www.talentcure.com/sitemap.xml
+Sitemap: https://www.talentcure.com/image-sitemap.xml
+
+# Host directive
+Host: https://www.talentcure.com

@@ -1,0 +1,18 @@
+
+<svg width="120" height="80" viewBox="0 0 120 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="talentcure-gradient-vertical" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Logo background with gradient -->
+  <rect x="40" y="4" width="40" height="40" rx="8" fill="url(#talentcure-gradient-vertical)" />
+  
+  <!-- Heart icon -->
+  <path d="M60 39c-1.5-1.2-7-5.8-10.5-11.5-2.5-4.1-1.8-9.8 2.5-12.5 2.5-1.5 5.5-.5 8 2 2.5-2.5 5.5-3.5 8-2 4.3 2.7 5 8.4 2.5 12.5C66.5 33.2 61.5 37.8 60 39z" fill="white"/>
+  
+  <!-- Company name -->
+  <text x="60" y="62" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">Talent Cure</text>
+</svg>

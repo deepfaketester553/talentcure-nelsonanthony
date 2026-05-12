@@ -1,0 +1,11 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<browserconfig>
+    <msapplication>
+        <tile>
+            <square150x150logo src="/lovable-uploads/22a77d17-2f7a-4872-a3ba-69eb5df8d08e.png"/>
+            <square310x310logo src="/lovable-uploads/22a77d17-2f7a-4872-a3ba-69eb5df8d08e.png"/>
+            <TileColor>#2563eb</TileColor>
+        </tile>
+    </msapplication>
+</browserconfig>

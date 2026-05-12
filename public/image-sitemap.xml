@@ -1,0 +1,26 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.talentcure.com/</loc>
+    <image:image>
+      <image:loc>https://www.talentcure.com/og-image.png</image:loc>
+      <image:title>TalentCure AI Healthcare Recruitment Platform</image:title>
+      <image:caption>AI-powered healthcare recruiting platform for hiring nurses, physicians and allied health professionals</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.talentcure.com/lovable-uploads/22a77d17-2f7a-4872-a3ba-69eb5df8d08e.png</image:loc>
+      <image:title>TalentCure Logo</image:title>
+      <image:caption>TalentCure healthcare recruitment platform logo</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.talentcure.com/healthcare-recruitment-platform</loc>
+    <image:image>
+      <image:loc>https://www.talentcure.com/og-image.png</image:loc>
+      <image:title>Healthcare Recruitment Platform Dashboard</image:title>
+      <image:caption>Complete healthcare recruitment platform with AI matching and candidate analytics</image:caption>
+    </image:image>
+  </url>
+</urlset>

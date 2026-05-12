@@ -1,0 +1,31 @@
+
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cura-gradient-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer C shape -->
+  <path d="M24 4C35.046 4 44 12.954 44 24C44 35.046 35.046 44 24 44C12.954 44 4 35.046 4 24C4 12.954 12.954 4 24 4Z" fill="none" stroke="url(#cura-gradient-light)" stroke-width="3" stroke-linecap="round" stroke-dasharray="0 0 35 15" stroke-dashoffset="8"/>
+  
+  <!-- Neural network nodes -->
+  <circle cx="18" cy="18" r="2" fill="#0ea5e9" opacity="0.8" />
+  <circle cx="30" cy="18" r="2" fill="#06b6d4" opacity="0.8" />
+  <circle cx="18" cy="30" r="2" fill="#10b981" opacity="0.8" />
+  <circle cx="30" cy="30" r="2" fill="#0ea5e9" opacity="0.8" />
+  <circle cx="24" cy="24" r="3" fill="#06b6d4" />
+  
+  <!-- Connecting lines -->
+  <line x1="18" y1="18" x2="24" y2="24" stroke="#64748b" stroke-width="1" opacity="0.6" />
+  <line x1="30" y1="18" x2="24" y2="24" stroke="#64748b" stroke-width="1" opacity="0.6" />
+  <line x1="18" y1="30" x2="24" y2="24" stroke="#64748b" stroke-width="1" opacity="0.6" />
+  <line x1="30" y1="30" x2="24" y2="24" stroke="#64748b" stroke-width="1" opacity="0.6" />
+  
+  <!-- Medical cross -->
+  <path d="M24 20V28M20 24H28" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.9"/>
+  
+  <!-- Pulse effect -->
+  <circle cx="24" cy="24" r="16" fill="none" stroke="#10b981" stroke-width="0.5" opacity="0.3" stroke-dasharray="2 4"/>
+</svg>
